@@ -13,8 +13,8 @@ cleanup() {
 trap cleanup SIGINT
 
 mkdir -p attendance_tracker_${input}
-mkdir attendance_tracker_${input}/Helpers
-mkdir attendance_tracker_${input}/reports
+mkdir -p attendance_tracker_${input}/Helpers
+mkdir -p attendance_tracker_${input}/reports
 
 cp config.json attendance_tracker_${input}/Helpers/config.json
 cp assets.csv attendance_tracker_${input}/Helpers/assets.csv
