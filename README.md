@@ -1,5 +1,8 @@
 # Setup Project Script
 
+## Video Walkthrough
+https://www.loom.com/share/d235bb7fffb74c1e9f5f60190936609b
+
 ## How to run it
 
 Make sure these 4 files are in the same folder as the script:
